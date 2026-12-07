@@ -1,7 +1,4 @@
-26.12.7.1 : Commit Inicial
+26.12.7.2 : Conversão de imagens
 
-- `clone.py` lê também `data/config.json` e combina os repositórios das duas configurações.
-- `clone.py` usa `/zrfisaac` no Linux e `LETRA:\zrfisaac` no Windows como raiz dos clones.
-- `README.md` apresenta o projeto sem o histórico de alterações.
-- `AGENTS.md` reúne orientações para assistentes e define o fluxo de atualização deste arquivo.
-- `CHANGE.md` reúne a descrição geral do commit e os itens de alteração para copiar.
+- Adiciona os arquivos de imagem `banner.webp`, `character.webp`, `desktop.webp`, `logo.ico`, `logo.png`, `logo.svg`, `mobile.webp`, `pixel.webp` e `social.webp`.
+- Adiciona as versões PNG de `banner.webp`, `character.webp`, `desktop.webp`, `mobile.webp`, `pixel.webp` e `social.webp`.
