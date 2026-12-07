@@ -1,0 +1,13 @@
+{
+	"c_clone": [
+		// # : - folder
+		["https://github.com/zrfisaac/folder.data.git", "data"],
+
+		// # : - site
+		["https://github.com/BoraDeGaita/BoraDeGaita.github.io.git", "site/bora-de-gaita"],
+
+		// # : - zrfisaac
+		["https://github.com/zrfisaac/zrfisaac.git", "github"],
+		["https://github.com/zrfisaac/wiki.git", "wiki"]
+	]
+}

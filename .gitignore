@@ -1,0 +1,51 @@
+# [ zrfisaac ]
+
+# [ about ]
+# - author : Isaac Caires Santana
+# . - email : zrfisaac@gmail.com
+# . - site : zrfisaac.github.io
+
+# [ gitignore ]
+*/
+.*
+!.github/
+!arch/
+!autorun/
+!bash/
+!batch/
+!c/
+!choco/
+!content/
+!content/**
+!cpp/
+!debian/
+!en/
+!es/
+!get/
+!gitignore/
+!go/
+!it/
+!ja/
+!js/
+!manjaro/
+!mssql/
+!mint/
+!nasm/
+!pallet/
+!pt/
+!python/
+!qemu/
+!rust/
+!version/
+!wine/
+!winget/
+!zh/
+
+# : - base
+$*
+_*
+!*.github
+!*.gitignore
+!*_sidebar.md
+*.db
+*.log
